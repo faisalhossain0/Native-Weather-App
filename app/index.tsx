@@ -46,7 +46,7 @@ export default function App() {
   const fadeAnim = useRef(new Animated.Value(0)).current;
   const translateYAnim = useRef(new Animated.Value(20)).current;
 
-  const API_KEY = "3a987b18f889e61abd12ee599b726e32";
+  const API_KEY = "apikey"; // Replace with your OpenWeatherMap API key
   const unitSymbol = unit === "metric" ? "°C" : "°F";
 
   const fetchWeather = async () => {
